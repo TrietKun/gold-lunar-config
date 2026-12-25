@@ -1,8 +1,8 @@
 {
-  "date": "20261225",
+  "date": "20261226",
   "trend": "flat",
-  "confidence": 50,
-  "narrative": "Giá vàng miếng SJC hôm nay niêm yết ở mức 131.500.000 đồng/lượng mua vào và 135.500.000 đồng/lượng bán ra. Thị trường đang giằng co khi đà tăng ngắn hạn của vàng thế giới và tỷ giá USD/VND bị đối trọng bởi xu hướng giảm của vàng thế giới (-0,98%) cùng áp lực giảm từ mức chênh lệch giá 18,5%. Do các tín hiệu tăng giảm triệt tiêu lẫn nhau, giá ngày mai nghiêng về đi ngang với độ tin cậy 50%. Nhận định chỉ mang tính tham khảo, không phải lời khuyên đầu tư.",
+  "confidence": 60,
+  "narrative": "Hôm nay, giá vàng miếng SJC được niêm yết ở mức 131.500.000 đ/lượng mua vào và 135.500.000 đ/lượng bán ra. Giá ngày mai nghiêng về đi ngang với độ tin cậy 60%. Xu hướng này xuất hiện do tác động giằng co khi đà tăng trong nước 3,83% cùng tỷ giá USD/VND tăng 0,22% bị kìm lại bởi xu hướng vàng thế giới giảm 1,14%, chênh lệch giá 18,6% theo hướng giảm và đà 3 phiên thế giới ở mức trung tính 0,30%. Nhận định chỉ mang tính tham khảo, không phải lời khuyên đầu tư.",
   "model": "Gemini Flash",
-  "generatedAt": "2026-12-24T17:40:00.643Z"
+  "generatedAt": "2026-12-25T17:38:31.413Z"
 }
