@@ -1,8 +1,8 @@
 {
-  "date": "20261231",
+  "date": "20270101",
   "trend": "down",
   "confidence": 78,
-  "narrative": "Vàng miếng SJC hiện đang neo ở mức 133,2 triệu đồng/lượng khi bán ra, tăng 2,86% so với phiên trước đó. Dự báo giá ngày mai có xu hướng giảm với độ tin cậy 78% do áp lực từ đà giảm 3,24% của thị trường thế giới trong 3 phiên gần nhất. Chênh lệch giá trong nước so với thế giới quy đổi ở mức 20,7% cũng là yếu tố hỗ trợ cho nhận định điều chỉnh này. Nhận định chỉ mang tính tham khảo, không phải lời khuyên đầu tư.",
+  "narrative": "Vàng SJC hiện giao dịch ở mức 129,1 - 133,1 triệu đồng/lượng, tăng 1,99% so với hôm qua. Dự báo giá ngày mai nghiêng về giảm với độ tin cậy 78% do xu hướng thế giới 7 ngày giảm 2,36% và đà 3 phiên gần nhất giảm 0,34%. Áp lực giảm này được củng cố bởi chênh lệch giá trong nước so với thế giới quy đổi đang hướng giảm ở mức 18,2%. Nhận định chỉ mang tính tham khảo, không phải lời khuyên đầu tư.",
   "model": "Groq",
-  "generatedAt": "2026-12-30T18:26:40.631Z"
+  "generatedAt": "2026-12-31T18:37:51.015Z"
 }
